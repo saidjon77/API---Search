@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./main.css">
+    <title>API - Search</title>
+</head>
+
+<body>
+    <div class="conatiner">
+        <nav>
+            <div class="nav-img">
+                <img src="data:image/png;base64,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"
+                    alt="">
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="Search..." class="search-input">
+                <button class="search-btn">Search</button>
+            </div>
+        </nav>
+        <div class="display-images">
+            <!-- <div class="img">
+                <img src="https://images.pexels.com/photos/33053049/pexels-photo-33053049.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                    alt="">
+                <h3>Ecem Arslan</h3>
+            </div> -->
+        </div>
+    </div>
+</body>
+<script src="./app.js"></script>
+
+</html>
